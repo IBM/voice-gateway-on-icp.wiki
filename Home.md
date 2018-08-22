@@ -4,7 +4,7 @@ Automating Call Centers with Voice Gateway on IBM Cloud Private
 
 # Short Description
 
-Use the Voice Gateway offering on IBM Cloud Private to automatically orchestrate Twilio's Programmable Voice, Watson Speech to Text, Watson Assistant, and Watson Text to Speech; so that you don't have to!
+Use the Voice Gateway offering on IBM Cloud Private to automatically orchestrate Twilio's Elastic SIP Trunking, Watson Speech to Text, Watson Assistant, and Watson Text to Speech; so that you don't have to!
 
 # Offering Type
 
@@ -59,12 +59,10 @@ Connect Voice Gateway to Twilio via the SIP communication protocol
 * [Watson Text to Speech](https://www.ibm.com/watson/developercloud/text-to-speech.html): Converts written text into natural sounding audio in a variety of languages and voices.
 * [Watson Speech to Text](https://www.ibm.com/watson/developercloud/speech-to-text.html): A service that converts human voice into written text.
 * [Twilio](https://console.ng.bluemix.net/catalog/services/twilio): Integrate voice, messaging, and VoIP into your web and mobile apps.
-* [Flask](http://flask.pocoo.org/): is a micro web framework.
 
 ## Featured technologies
 
 * [Artificial Intelligence](https://medium.com/ibm-data-science-experience): Artificial intelligence can be applied to disparate solution spaces to deliver disruptive technologies.
-* [Python](https://www.python.org/): Python is a programming language that lets you work more quickly and integrate your systems more effectively.
 
 # Blog
 
