@@ -1,10 +1,10 @@
 # Short Name
 
-Automating Call Centers with Voice Gateway on IBM Cloud Private
+Create a next generation call center with Voice Gateway
 
 # Short Description
 
-Use the Voice Gateway offering on IBM Cloud Private to automatically orchestrate Twilio's Elastic SIP Trunking, Watson Speech to Text, Watson Assistant, and Watson Text to Speech; so that you don't have to!
+Use the Voice Gateway offering on IBM Cloud Private to orchestrate Watson and Twilio
 
 # Offering Type
 
@@ -12,7 +12,7 @@ Cognitive
 
 # Introduction
 
-This code pattern is a Voice Gateway application that enables companies to automate their call centers using Watson Assistant, Text to Speech, and Speech to Text, without having to orchestrate between all the different services yourself; the Voice Gateway will do that for you.
+This code pattern is a Voice Gateway walkthrough that enables companies to automate their call centers using Watson Assistant, Text to Speech, and Speech to Text, without having to orchestrate between all the different services yourself; the Voice Gateway will do that for you.
 
 # Author
 
@@ -32,12 +32,20 @@ By Steve Martinelli & Tanmay Bakshi
 
 # Overview
 
+IBM Voice Gateway enables direct voice interactions over a telephone with a cognitive self-service agent or the ability to transcribe a phone call between a caller and agent so that the conversation can be processed with analytics for real-time agent feedback. Voice Gateway orchestrates Watson services and integrates them with a public or private telephone network by using the Session Initiation Protocol (SIP).
+
+IBM Voice Gateway allows deployers to:
+
+* Improve telephone-based customer service: Connect IBM Watson services to your telephone systems, allowing it to answer queries from callers, do call triage and transfer to appropriate agents if necessary.
+* Drive down costs: Reduce costs by using IBM Watson to handle some of your calls instead of call center agents.
+* Deployment flexibility: Connect seamlessly to the IBM Watson services in IBM Cloud from either a cloud-based or on-premises IBM Voice Gateway deployment.
+
 When the reader has completed this Code Pattern, they will understand how to:
 
-Provision Watson Assistant, Speech to Text, and Text to Speech services on IBM Cloud
-Import a sample Call Center dialog to Watson Assistant
-Deploy a Voice Gateway service on IBM Cloud Private
-Connect Voice Gateway to Twilio via the SIP communication protocol
+* Provision Watson Assistant, Speech to Text, and Text to Speech services on IBM Cloud
+* Import a sample Call Center dialog to Watson Assistant
+* Deploy a Voice Gateway service on IBM Cloud Private
+* Connect Voice Gateway to Twilio via the SIP communication protocol
 
 ## Flow
 
