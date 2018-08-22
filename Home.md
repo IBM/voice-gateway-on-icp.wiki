@@ -68,7 +68,7 @@ Connect Voice Gateway to Twilio via the SIP communication protocol
 
 ## Blog Title
 
-TBD
+Our first IBM Voice Gateway code pattern demonstrates how to use AI and Hybrid Cloud to create a next generation call center
 
 ## Blog Author
 
@@ -76,7 +76,7 @@ by Steve Martinelli & Tanmay Bakshi
 
 ## Blog Content
 
-TBD
+https://github.ibm.com/stevemar/shareables/tree/master/voice-gateway-blog
 
 # Links
 
