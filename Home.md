@@ -46,10 +46,10 @@ Connect Voice Gateway to Twilio via the SIP communication protocol
 3. Voice Gateway calls Watson Speech to Text to transcribe user input.
 4. Based on user input, certain flows in Watson Assistant will be triggered.
 5. Any results from Watson Assistant will be transmitted back to the Voice Gateway service via Watson Text to Speech.
-6. Voice Gateway will sends the audio back to the Twilio Programmable Voice service.
+6. Voice Gateway will sends the audio back via the Elastic SIP Trunk.
 7. The resulting audio is played back to the user.
 
-![](images/architecture.png)
+![](https://github.com/IBM/voice-gateway-on-icp/blob/master/images/architecture.png)
 
 ## Included components
 
